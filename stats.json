@@ -2,28 +2,28 @@
   "username": "KaueASB",
   "year": 2026,
   "contributions": {
-    "total": 4351,
+    "total": 4364,
     "restricted": 0,
-    "commits_from_github": 3914,
-    "pull_requests_from_github": 426,
+    "commits_from_github": 3925,
+    "pull_requests_from_github": 428,
     "reviews_from_github": 1,
     "issues_from_github": 0,
     "repositories_with_commits": 20
   },
   "commits": {
-    "all_time": 6440,
-    "year": 3935
+    "all_time": 6451,
+    "year": 3946
   },
   "pull_requests": {
-    "authored": 426,
-    "merged": 421,
+    "authored": 428,
+    "merged": 423,
     "open": 2,
     "closed_unmerged": 3
   },
   "repositories": [
     {
       "repository": "genoa-seguros/ZecaBackEndV2",
-      "prs_authored": 158
+      "prs_authored": 160
     },
     {
       "repository": "genoa-seguros/Zecav2",
