@@ -2,28 +2,28 @@
   "username": "KaueASB",
   "year": 2026,
   "contributions": {
-    "total": 4364,
+    "total": 4428,
     "restricted": 0,
-    "commits_from_github": 3925,
-    "pull_requests_from_github": 428,
+    "commits_from_github": 3987,
+    "pull_requests_from_github": 430,
     "reviews_from_github": 1,
     "issues_from_github": 0,
     "repositories_with_commits": 20
   },
   "commits": {
-    "all_time": 6451,
-    "year": 3946
+    "all_time": 6513,
+    "year": 4008
   },
   "pull_requests": {
-    "authored": 428,
-    "merged": 423,
+    "authored": 430,
+    "merged": 425,
     "open": 2,
     "closed_unmerged": 3
   },
   "repositories": [
     {
       "repository": "genoa-seguros/ZecaBackEndV2",
-      "prs_authored": 160
+      "prs_authored": 161
     },
     {
       "repository": "genoa-seguros/Zecav2",
@@ -39,7 +39,7 @@
     },
     {
       "repository": "genoa-seguros/coinsure-rh-frontend",
-      "prs_authored": 26
+      "prs_authored": 27
     },
     {
       "repository": "genoa-seguros/Plataforma-Cross-Sell",
