@@ -2,22 +2,22 @@
   "username": "KaueASB",
   "year": 2026,
   "contributions": {
-    "total": 4534,
+    "total": 4569,
     "restricted": 0,
-    "commits_from_github": 4084,
+    "commits_from_github": 4119,
     "pull_requests_from_github": 438,
     "reviews_from_github": 1,
     "issues_from_github": 1,
     "repositories_with_commits": 20
   },
   "commits": {
-    "all_time": 6610,
-    "year": 4105
+    "all_time": 6645,
+    "year": 4140
   },
   "pull_requests": {
     "authored": 438,
-    "merged": 432,
-    "open": 2,
+    "merged": 434,
+    "open": 0,
     "closed_unmerged": 4
   },
   "repositories": [
