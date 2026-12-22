@@ -2,32 +2,32 @@
   "username": "KaueASB",
   "year": 2026,
   "contributions": {
-    "total": 4770,
+    "total": 4853,
     "restricted": 0,
-    "commits_from_github": 4315,
-    "pull_requests_from_github": 442,
+    "commits_from_github": 4380,
+    "pull_requests_from_github": 460,
     "reviews_from_github": 1,
     "issues_from_github": 2,
-    "repositories_with_commits": 20
+    "repositories_with_commits": 24
   },
   "commits": {
-    "all_time": 6841,
-    "year": 4336
+    "all_time": 6906,
+    "year": 4401
   },
   "pull_requests": {
-    "authored": 442,
-    "merged": 437,
-    "open": 0,
-    "closed_unmerged": 5
+    "authored": 460,
+    "merged": 446,
+    "open": 2,
+    "closed_unmerged": 12
   },
   "repositories": [
     {
       "repository": "genoa-seguros/ZecaBackEndV2",
-      "prs_authored": 169
+      "prs_authored": 170
     },
     {
       "repository": "genoa-seguros/Zecav2",
-      "prs_authored": 72
+      "prs_authored": 73
     },
     {
       "repository": "kjr-desenvolvimento/voltlab",
@@ -54,6 +54,10 @@
       "prs_authored": 20
     },
     {
+      "repository": "genoa-seguros/apps-template",
+      "prs_authored": 10
+    },
+    {
       "repository": "kjr-desenvolvimento/conserte-car-lp",
       "prs_authored": 6
     },
@@ -68,6 +72,18 @@
     {
       "repository": "KaueASB/api-yt-download",
       "prs_authored": 4
+    },
+    {
+      "repository": "genoa-seguros/apps-raissa-reig",
+      "prs_authored": 2
+    },
+    {
+      "repository": "genoa-seguros/apps-denise",
+      "prs_authored": 2
+    },
+    {
+      "repository": "genoa-seguros/apps-kaue",
+      "prs_authored": 2
     },
     {
       "repository": "genoa-seguros/innoa-ai",
