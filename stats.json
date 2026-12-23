@@ -2,32 +2,32 @@
   "username": "KaueASB",
   "year": 2026,
   "contributions": {
-    "total": 4853,
+    "total": 4953,
     "restricted": 0,
-    "commits_from_github": 4380,
-    "pull_requests_from_github": 460,
-    "reviews_from_github": 1,
+    "commits_from_github": 4472,
+    "pull_requests_from_github": 467,
+    "reviews_from_github": 2,
     "issues_from_github": 2,
     "repositories_with_commits": 24
   },
   "commits": {
-    "all_time": 6906,
-    "year": 4401
+    "all_time": 6998,
+    "year": 4493
   },
   "pull_requests": {
-    "authored": 460,
-    "merged": 446,
-    "open": 2,
+    "authored": 467,
+    "merged": 455,
+    "open": 0,
     "closed_unmerged": 12
   },
   "repositories": [
     {
       "repository": "genoa-seguros/ZecaBackEndV2",
-      "prs_authored": 170
+      "prs_authored": 173
     },
     {
       "repository": "genoa-seguros/Zecav2",
-      "prs_authored": 73
+      "prs_authored": 77
     },
     {
       "repository": "kjr-desenvolvimento/voltlab",
