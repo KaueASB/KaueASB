@@ -2,44 +2,44 @@
   "username": "KaueASB",
   "year": 2026,
   "contributions": {
-    "total": 5158,
+    "total": 5196,
     "restricted": 0,
-    "commits_from_github": 4631,
-    "pull_requests_from_github": 492,
+    "commits_from_github": 4657,
+    "pull_requests_from_github": 503,
     "reviews_from_github": 3,
-    "issues_from_github": 22,
+    "issues_from_github": 23,
     "repositories_with_commits": 24
   },
   "commits": {
-    "all_time": 7157,
-    "year": 4652
+    "all_time": 7183,
+    "year": 4678
   },
   "pull_requests": {
-    "authored": 492,
-    "merged": 480,
-    "open": 0,
+    "authored": 503,
+    "merged": 486,
+    "open": 5,
     "closed_unmerged": 12
   },
   "repositories": [
     {
       "repository": "genoa-seguros/ZecaBackEndV2",
-      "prs_authored": 173
+      "prs_authored": 175
     },
     {
       "repository": "genoa-seguros/Zecav2",
-      "prs_authored": 77
+      "prs_authored": 78
     },
     {
       "repository": "kjr-desenvolvimento/voltlab",
-      "prs_authored": 63
+      "prs_authored": 69
     },
     {
       "repository": "genoa-seguros/coinsure-rh-backend",
-      "prs_authored": 42
+      "prs_authored": 43
     },
     {
       "repository": "genoa-seguros/coinsure-rh-frontend",
-      "prs_authored": 28
+      "prs_authored": 29
     },
     {
       "repository": "genoa-seguros/Plataforma-Cross-Sell",
